@@ -1,0 +1,253 @@
+/* BubbleShooter.css */
+.bubble-landing {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.landing-content {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+.landing-content h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+}
+
+.game-instructions {
+  text-align: left;
+  margin: 30px 0;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.game-instructions h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.game-instructions ul {
+  list-style: none;
+  padding: 0;
+}
+
+.game-instructions li {
+  padding: 8px 0;
+  color: #666;
+  position: relative;
+  padding-left: 25px;
+}
+
+.game-instructions li:before {
+  content: '🎯';
+  position: absolute;
+  left: 0;
+}
+
+.landing-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.start-button, .exit-button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-button {
+  background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.exit-button {
+  background: #6c757d;
+  color: white;
+}
+
+/* Game Styles */
+.bubble-game-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  padding: 20px;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+
+.game-header h2 {
+  font-size: 2em;
+  background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.game-info {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.score {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.next-bubble {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bubble-preview {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.game-area {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.game-canvas {
+  border: 3px solid #4ECDC4;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #0f3460 0%, #1a1a2e 100%);
+  cursor: crosshair;
+}
+
+.game-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.game-message {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 20px;
+  color: #333;
+}
+
+.game-message h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.game-message p {
+  font-size: 1.5em;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.game-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.restart-btn, .exit-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.restart-btn {
+  background: linear-gradient(45deg, #4ECDC4, #45B7D1);
+  color: white;
+}
+
+.exit-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.game-controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.control-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #4ECDC4;
+}
+
+.control-btn:hover {
+  background: #4ECDC4;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .landing-content {
+    margin: 20px;
+    padding: 30px 20px;
+  }
+  
+  .landing-content h1 {
+    font-size: 2em;
+  }
+  
+  .game-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .game-canvas {
+    width: 95%;
+    height: auto;
+  }
+  
+  .game-buttons {
+    flex-direction: column;
+  }
+}
